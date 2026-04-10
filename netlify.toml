@@ -1,0 +1,6 @@
+[build]
+  command = "npx @netlify/plugin-nextjs"
+  publish = ".next"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
